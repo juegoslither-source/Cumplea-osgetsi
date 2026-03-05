@@ -1,0 +1,64 @@
+canvas {
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+p {
+	margin: 0 0;
+	position: absolute;
+	font: 16px Verdana;
+	color: #eee;
+	height: 25px;
+	top: calc( 100vh - 30px );
+	text-shadow: 0 0 2px white;
+}
+p a {
+	text-decoration: none;
+	color: #aaa;
+}
+span {
+	font-size: 11px;
+}
+p > a:first-of-type {
+	font-size: 20px;
+}
+body {
+	overflow: hidden;
+	background:#111;
+	font-family: Verdana;
+}
+
+/* Caja elegante del mensaje */
+.mensaje {
+	position:absolute;
+	top:50%;
+	left:50%;
+	transform:translate(-50%,-50%);
+	background:rgba(255,255,255,0.08);
+	backdrop-filter: blur(10px);
+	padding:25px;
+	border-radius:15px;
+	width:80%;
+	max-width:500px;
+	color:white;
+	text-align:center;
+	box-shadow:0 0 25px rgba(255,255,255,0.2);
+	display:none;
+}
+.mensaje h2{
+	margin-bottom:15px;
+	color:#ffd6ff;
+}
+.mensaje p{
+	position:relative;
+	top:0;
+	color:#eee;
+	font-size:14px;
+	height:auto;
+}
+.botonMusica{
+	position:absolute;
+	top:20px;
+	right:20px;
+	z-index:10;
+}
